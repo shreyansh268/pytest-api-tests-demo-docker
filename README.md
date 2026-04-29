@@ -2,6 +2,9 @@
 
 API test suite built with **pytest** and **requests**, containerized with Docker, and automated via GitHub Actions.
 
+<img width="829" height="364" alt="image" src="https://github.com/user-attachments/assets/6b5732e1-19ea-4e5e-b8e5-44e8f2742d6a" />
+
+
 ## Stack
 
 - Python 3.11
