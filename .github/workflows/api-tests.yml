@@ -21,8 +21,8 @@ jobs:
         
       - name: Run API tests on container
         run: |
-          docker-compose up --build --abort-on-container-exit
-          docker-compose down
+          docker compose up --build --abort-on-container-exit
+          docker compose down
 
       - name: Upload test report
         uses: actions/upload-artifact@v4
