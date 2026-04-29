@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  api-tests:
+    build: .
+    environment:
+      - BASE_URL=https://jsonplaceholder.typicode.com
+    volumes:
+      - ./reports:/app/reports
